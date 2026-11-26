@@ -1,25 +1,29 @@
-# Cybersecurity Homelab & Portfolio
+# Cybersecurity Homelab & Research
 
 Welcome to my GitHub!
 
-### Who am I?
-I'm a cybersecurity professional with a background in Security Operations (SOC). I'm passionate about understanding how systems work, investigating security threats and improving security through hands-on experience.
+## Who Am I?
 
-### What am I currently working on?
-- Building and securing my own cybersecurity homelab.
-- Exploring detection engineering and incident response.
-- Practicing Active Directory security and penetration testing.
-- Documenting technical projects, configurations and lessons learned.
+I'm a cybersecurity professional with a background in Security Operations (SOC).
 
-### Tools & Technologies
-- **Infrastructure:** Proxmox VE, OPNsense, Linux & Windows 
-- **Security Monitoring:** Wazuh, Eric Zimmerman's DFIR Tools
-- **Network Analysis:** Wireshark, Zeek
-- **Offensive Security:** Kali Linux
+I build and investigate lab environments to understand how systems work, how they fail and how they can be defended.
 
-### Get in touch
-- LinkedIn: https://www.linkedin.com/in/k3ca/
+My learning approach combines system configuration, troubleshooting, controlled offensive testing, hardening and detection.
 
----
+## Featured Project
 
-*Build. Break. Investigate. Learn.*
+### [Proxmox Cybersecurity Homelab](https://github.com/AboeJunayd/proxmox-homelab-infrastructure)
+
+A personal lab with seven virtual machines across five VLANs, combining Active Directory, Windows and Linux endpoints, an internal web service and security monitoring.
+
+The project documents architecture, configuration decisions, troubleshooting and validation results.
+
+## Learning Goals
+
+- Configure Windows, Linux and network services.
+- Investigate issues and identify their root causes.
+- Test attack techniques in a controlled lab.
+- Use findings to improve configurations and reduce attack paths.
+- Validate telemetry and develop detections for tested behavior.
+
+Future case studies will document the test method, observations, defensive improvements and remaining limitations.
