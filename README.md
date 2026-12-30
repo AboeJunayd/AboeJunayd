@@ -1,29 +1,25 @@
 # Cybersecurity Homelab & Research
 
-Welcome to my GitHub!
+I'm a cybersecurity professional with a background in Security Operations (SOC) and a focus on security engineering, infrastructure automation and threat detection.
 
-## Who Am I?
-
-I'm a cybersecurity professional with a background in Security Operations (SOC).
-
-I build and investigate lab environments to understand how systems work, how they fail and how they can be defended.
-
-My learning approach combines system configuration, troubleshooting, controlled offensive testing, hardening and detection.
+I use my homelab to understand how systems work, how they fail and how they can be secured.
 
 ## Featured Project
 
 ### [Proxmox Cybersecurity Homelab](https://github.com/AboeJunayd/proxmox-homelab-infrastructure)
 
-A personal lab with seven virtual machines across five VLANs, combining Active Directory, Windows and Linux endpoints, an internal web service and security monitoring.
+A segmented Windows and Linux environment combining Active Directory, OPNsense, security monitoring and dedicated research systems.
 
-The project documents architecture, configuration decisions, troubleshooting and validation results.
+| Project | Focus |
+|---|---|
+| [Infrastructure](https://github.com/AboeJunayd/proxmox-homelab-infrastructure/tree/main/docs/infrastructure) | Network segmentation, firewalling and identity services |
+| [Vulnerability Operations](https://github.com/AboeJunayd/proxmox-homelab-infrastructure/tree/main/docs/vulnops) | Patch management and infrastructure automation using Bash, Python and PowerShell |
+| [Security Monitoring](https://github.com/AboeJunayd/proxmox-homelab-infrastructure/tree/main/docs/wazuh) | Wazuh, Sysmon and alert tuning |
 
-## Learning Goals
+## Research Interests
 
-- Configure Windows, Linux and network services.
-- Investigate issues and identify their root causes.
-- Test attack techniques in a controlled lab.
-- Use findings to improve configurations and reduce attack paths.
-- Validate telemetry and develop detections for tested behavior.
+- Security Engineering & Infrastructure Automation
+- Threat Hunting & Detection Engineering
+- Offensive Security & Digital Forensics
 
-Future case studies will document the test method, observations, defensive improvements and remaining limitations.
+My approach is hands-on: build, investigate, test and improve.
